@@ -12,7 +12,7 @@ OPENAI_MODEL = os.getenv("OPENAI_MODEL","gpt-4o")
 #--------Agent-----------------------
 TEMPERATURE = float(os.getenv("TEMPERATURE",0.7))
 MAX_ITERATIONS = int(os.getenv("MAX_ITERATIONS", 10))
-MAX_HOISTORY_MESSAGES =int(os.getenv("MAX_HISTORY_MESSAGES", 20))
+MAX_HISTORY_MESSAGES =int(os.getenv("MAX_HISTORY_MESSAGES", 20))
 
 #--------API--------------------------
 API_HOST =os.getenv("API_HOST","0.0.0.0")
